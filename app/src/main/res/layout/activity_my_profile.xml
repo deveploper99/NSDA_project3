@@ -1,0 +1,72 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0E5EC"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <FrameLayout
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@android:drawable/dialog_holo_light_frame"
+        android:layout_marginBottom="20dp">
+        <ImageView
+            android:id="@+id/imgProfileIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="15dp"
+            android:src="@android:drawable/ic_menu_myplaces" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Email Address"
+        android:textColor="#444444"
+        android:textSize="18sp"
+        android:fontFamily="serif"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/edtUsername"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Enter Username"
+        android:padding="15dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:elevation="4dp"
+        android:layout_marginBottom="25dp" />
+
+    <Button
+        android:id="@+id/btnUpdateUsername"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="UPDATE PROFILE"
+        android:backgroundTint="#061C7A"
+        app:cornerRadius="10dp"
+        android:textColor="#fff"
+        android:elevation="10dp"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnShare"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="SHARE LIVE LOCATION"
+        android:backgroundTint="#000000"
+        app:cornerRadius="10dp"
+        android:textColor="#fff"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnMap"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textColor="#fff"
+        android:text="OPEN SATELLITE MAP"
+        android:backgroundTint="#00B0FF"
+        app:cornerRadius="10dp" />
+</LinearLayout>

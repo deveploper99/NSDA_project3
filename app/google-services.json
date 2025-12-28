@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403311159786",
+    "project_id": "mylocatioshayaringapps",
+    "storage_bucket": "locatioshayaringapps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403311159786:android:f8be329bb0211c9e38aa93",
+        "android_client_info": {
+          "package_name": "com.example.locationshayaringapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVIMdQBf9NyRBYHPIKIhHaH5N3z5uSzHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="#1B1B1B"/>
+    </item>
+    <item>
+        <bitmap
+            android:src="@drawable/image"
+            android:gravity="center"
+            android:tileMode="repeat"/>
+    </item>
+</layer-list>
